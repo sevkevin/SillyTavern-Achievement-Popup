@@ -1,5 +1,3 @@
-# SillyTavern-Achievement-Popup
-
 🏆 成就弹窗 · Achievement Popup
 
 一个为 SillyTavern 打造的成就系统扩展。
@@ -21,11 +19,29 @@
 
 📥 安装方式
 
-复制下方链接，在 SillyTavern 的扩展安装入口粘贴即可。
+本扩展由主脚本和配套 Regex 隐藏规则组成，建议两项都安装。
+
+1. 安装成就弹窗主脚本
+
+复制下方链接，在 SillyTavern 对应的脚本安装入口粘贴即可。
 
 https://raw.githubusercontent.com/sevkevin/SillyTavern-Achievement-Popup/main/ws_achievement_popup_v25.json
 
-无需 Termux，无需手动下载文件。
+2. 导入 Regex 隐藏规则
+
+用于隐藏成就标签和角色档案标签，避免原始标签显示在聊天正文中。
+
+1. 下载下方 JSON 文件：
+   
+   https://raw.githubusercontent.com/sevkevin/SillyTavern-Achievement-Popup/main/regex_hide_tags.json
+
+2. 打开 SillyTavern 的 Extensions（扩展） 面板，找到 Regex。
+
+3. 点击 Regex 设置中的 Import 按钮，选择刚刚下载的 JSON 文件导入。
+
+导入后确认规则处于启用状态即可。
+
+注意： Regex 隐藏规则是配套配置，不会随主脚本自动安装。未导入时，主脚本仍可运行，但成就和角色档案的原始标签可能显示在聊天正文中。
 
 📌 版本信息
 
