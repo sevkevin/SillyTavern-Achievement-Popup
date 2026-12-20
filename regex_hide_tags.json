@@ -1,0 +1,17 @@
+{
+    "id": "07d5606e-1663-411e-8f23-b5493c8b46b2",
+    "scriptName": "隐藏成就弹窗原文及角色档案（配合Steam弹窗）",
+    "disabled": false,
+    "runOnEdit": true,
+    "findRegex": "/[ \\t]*<(?:ws_achievement\\b[^>]*?(?:\\/>|>[\\s\\S]*?<\\/ws_achievement>)|ws_galstatus\\b[^>]*?(?:\\/>|>[\\s\\S]*?<\\/ws_galstatus>))[ \\t]*\\r?\\n?/gi",
+    "trimStrings": [],
+    "replaceString": "",
+    "placement": [
+        2
+    ],
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null,
+    "markdownOnly": true,
+    "promptOnly": false
+}
